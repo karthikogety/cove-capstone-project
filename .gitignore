@@ -1,0 +1,61 @@
+# ------------------------
+# Python / Virtual Envs
+# ------------------------
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+
+# ------------------------
+# Logs / Temp
+# ------------------------
+*.log
+*.tmp
+*.out
+.DS_Store
+
+# ------------------------
+# Jupyter / Gradio
+# ------------------------
+.ipynb_checkpoints/
+.gradio/
+*.sqlite
+
+# ------------------------
+# Local Data
+# ------------------------
+data/cache/
+data/processed/
+data/raw/
+!data/README.md   # keep a placeholder if needed
+
+# ------------------------
+# FAISS Indexes / Embeddings
+# ------------------------
+*.faiss
+*.npy
+*.npz
+*.parquet
+*.h5
+
+# ------------------------
+# Build / Dist
+# ------------------------
+build/
+dist/
+*.whl
+
+# ------------------------
+# Checkpoints / Models
+# ------------------------
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.ckpt
+logs/
